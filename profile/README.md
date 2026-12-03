@@ -18,6 +18,14 @@ Folclore gaúcho, arte feita à mão (e por código) e um T-rex que não alcanç
 A gente faz jogos pequenos, bonitos e com sotaque. As histórias vêm do Sul do Brasil: das ruínas das
 Missões, das lendas contadas no galpão, do minuano. A trilha sonora, às vezes, vem do heavy metal.
 
+### Manifesto
+
+1. Fazemos jogos pequenos, terminados e feitos com capricho.
+2. Contamos as lendas do Sul com respeito, humor e sotaque.
+3. Criamos em público: protótipo aberto, devlog honesto, ouvido atento.
+4. Nosso código é aberto para aprender, nunca para revender.
+5. E quando o chefe aparece, o rex vira metal.
+
 ### Jogos
 
 Todos rodam direto no navegador.
