@@ -1,0 +1,15 @@
+[
+  { "name": "bug", "color": "C8102E", "description": "Algo quebrou" },
+  { "name": "ideia", "color": "FFD23F", "description": "Sugestão de mecânica, conteúdo ou melhoria" },
+  { "name": "triagem", "color": "8A939B", "description": "Ainda não foi analisada" },
+  { "name": "gameplay", "color": "3DBE6B", "description": "Mecânicas, controles e balanceamento" },
+  { "name": "arte", "color": "FF5FA2", "description": "Visual, animação e interface" },
+  { "name": "audio", "color": "FF8A3D", "description": "Música e efeitos sonoros" },
+  { "name": "performance", "color": "2D5DA1", "description": "Travadas, FPS e carregamento" },
+  { "name": "docs", "color": "FFF6E5", "description": "README, guias e textos" },
+  { "name": "boa-primeira-issue", "color": "7057FF", "description": "Boa para quem está começando" },
+  { "name": "ajuda-bem-vinda", "color": "008672", "description": "Quero ajuda da comunidade aqui" },
+  { "name": "devlog", "color": "3B2A63", "description": "Vira post no devlog" },
+  { "name": "modo-metal", "color": "0E0E10", "description": "Chefes, trailers e momentos épicos" },
+  { "name": "nao-vai-entrar", "color": "D4A017", "description": "Fechada sem implementar" }
+]

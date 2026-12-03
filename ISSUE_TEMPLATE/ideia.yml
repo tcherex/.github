@@ -1,0 +1,28 @@
+name: Ideia
+description: Sugestão de mecânica, conteúdo ou melhoria
+title: "[ideia] "
+labels: ["ideia"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia?
+      placeholder: O gaúcho podia ter um dash curto com invencibilidade, como uma rolada.
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: Por que deixaria o jogo melhor?
+  - type: textarea
+    id: referencia
+    attributes:
+      label: Referências
+      description: Outro jogo, vídeo ou desenho que mostre a ideia.
+  - type: checkboxes
+    id: termos
+    attributes:
+      label: Termos
+      options:
+        - label: Li os [termos de contribuição](https://github.com/tcherex/.github/blob/main/CONTRIBUTING.md#termos-de-contribuição-importante) e concordo que a ideia pode ser usada no jogo.
+          required: true
