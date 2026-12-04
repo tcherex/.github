@@ -24,7 +24,7 @@ Missões, das lendas contadas no galpão, do minuano. A trilha sonora, às vezes
 2. Contamos as lendas do Sul com respeito, humor e sotaque.
 3. Criamos em público: protótipo aberto, devlog honesto, ouvido atento.
 4. Nosso código é aberto para aprender, nunca para revender.
-5. E quando o chefe aparece, o rex vira metal.
+5. E quando o chefe aparece, o rex mostra os dentes.
 
 ### Jogos
 
