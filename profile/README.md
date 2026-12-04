@@ -81,25 +81,45 @@
 <table>
   <tr>
     <td width="220" align="center" valign="top">
-      <img src="alysson.png" alt="Foto de Alysson Borges" width="200"><br>
+      <img src="alysson.png" alt="Foto de Alysson Borges" width="180"><br>
       <b>Alysson Borges</b><br>
       <sub>Fundador e desenvolvedor</sub><br>
-      <img src="https://img.shields.io/badge/game%20dev-solo-55DF5A?style=flat-square" alt="Game dev solo">
+      <img src="https://img.shields.io/badge/game%20design-c%C3%B3digo-55DF5A?style=flat-square" alt="Game design e código">
     </td>
     <td valign="top">
       <p>
-        Desenvolvedor, professor de programação e IA e graduado em jogos. Gaúcho missioneiro, faz a
-        Tchê-Rex sozinho nas horas que sobram entre o trabalho e a sala de aula, transformando as lendas
-        e as ruínas da própria terra em jogos pequenos, bem-feitos e com sotaque. A trilha sonora da
-        produção, quase sempre, é power metal.
+        Desenvolvedor, professor de programação e IA e graduado em jogos. Gaúcho missioneiro, faz os jogos
+        nas horas que sobram entre o trabalho e a sala de aula, transformando as lendas e as ruínas da
+        própria terra em jogos pequenos, bem-feitos e com sotaque. A trilha sonora da produção, quase
+        sempre, é power metal.
       </p>
       <ul>
         <li>Desenha e programa cada jogo, do primeiro protótipo ao polimento</li>
         <li>Pesquisa o folclore gaúcho e a história das Missões para contar tudo com respeito</li>
-        <li>Faz a arte e o som por código, em pixel art, vetor e Web Audio</li>
+        <li>Faz o som e a arte dos protótipos por código, em pixel art, vetor e Web Audio</li>
         <li>Abre o processo no devlog e no código, para quem quiser aprender junto</li>
       </ul>
-      <p><a href="https://github.com/dunkelhai">@dunkelhai no GitHub</a></p>
+      <p><a href="https://github.com/dunkelhai">@dunkelhai</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="220" align="center" valign="top">
+      <img src="larissa.png" alt="Foto de Larissa Pellini" width="180"><br>
+      <b>Larissa Pellini</b><br>
+      <sub>Parceira: direção visual, marketing e arte</sub><br>
+      <img src="https://img.shields.io/badge/visual-comunica%C3%A7%C3%A3o-FDC242?style=flat-square" alt="Visual e comunicação">
+    </td>
+    <td valign="top">
+      <p>
+        Especialista em marketing e fotógrafa profissional. É parceira da Tchê-Rex no jeito como o
+        estúdio e os jogos aparecem para o mundo, da identidade visual às redes.
+      </p>
+      <ul>
+        <li>Cuida da direção visual da marca e dos jogos</li>
+        <li>Planeja o marketing e a presença do estúdio nas redes</li>
+        <li>Ajuda nas artes de divulgação, capas e materiais dos jogos</li>
+      </ul>
+      <p><a href="https://github.com/lari-pellini">@lari-pellini</a></p>
     </td>
   </tr>
 </table>
