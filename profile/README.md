@@ -6,8 +6,8 @@
 Folclore gaúcho, arte feita à mão (e por código) e um T-rex que não alcança a cuia.</p>
 
 <p align="center">
-  <a href="https://tcherex.github.io">Site</a> ·
-  <a href="https://tcherex.github.io/devlog/">Devlog</a> ·
+  <a href="https://tcherex.com">Site</a> ·
+  <a href="https://tcherex.com/devlog/">Devlog</a> ·
   <a href="https://github.com/tcherex/.github/blob/main/CONTRIBUTING.md">Como contribuir</a>
 </p>
 
@@ -32,12 +32,12 @@ Todos rodam direto no navegador.
 
 | Jogo | Gênero | Status | Jogar | Código |
 |---|---|---|---|---|
-| **Brasa e Ruína** | Soulslike 2D nas ruínas das Missões, contra o Boitatá | Protótipo jogável | [Jogar](https://tcherex.github.io/sepe-souls/) | [sepe-souls](https://github.com/tcherex/sepe-souls) |
-| **Lendas do Pampa** | Deck-builder roguelike com o folclore gaúcho | Protótipo jogável | [Jogar](https://tcherex.github.io/lendas-do-pampa/) | [lendas-do-pampa](https://github.com/tcherex/lendas-do-pampa) |
-| **Sete Povos** | Tactics por turnos em hexágonos numa redução jesuítica | Protótipo jogável | [Jogar](https://tcherex.github.io/sete-povos/) | [sete-povos](https://github.com/tcherex/sete-povos) |
-| **Erva e Sakura** | Cozy sim numa vila gaúcho-japonesa | Protótipo jogável | [Jogar](https://tcherex.github.io/erva-e-sakura/) | [erva-e-sakura](https://github.com/tcherex/erva-e-sakura) |
-| **Eras** | Rhythm bullet hell num show em três eras | Protótipo jogável | [Jogar](https://tcherex.github.io/eras/) | [eras](https://github.com/tcherex/eras) |
-| **Bronze e Poeira** | Batalha de exércitos por turnos, épico de espada e sandália | Protótipo jogável | [Jogar](https://tcherex.github.io/bronze-e-poeira/) | [bronze-e-poeira](https://github.com/tcherex/bronze-e-poeira) |
+| **Brasa e Ruína** | Soulslike 2D nas ruínas das Missões, contra o Boitatá | Protótipo jogável | [Jogar](https://tcherex.com/sepe-souls/) | [sepe-souls](https://github.com/tcherex/sepe-souls) |
+| **Lendas do Pampa** | Deck-builder roguelike com o folclore gaúcho | Protótipo jogável | [Jogar](https://tcherex.com/lendas-do-pampa/) | [lendas-do-pampa](https://github.com/tcherex/lendas-do-pampa) |
+| **Sete Povos** | Tactics por turnos em hexágonos numa redução jesuítica | Protótipo jogável | [Jogar](https://tcherex.com/sete-povos/) | [sete-povos](https://github.com/tcherex/sete-povos) |
+| **Erva e Sakura** | Cozy sim numa vila gaúcho-japonesa | Protótipo jogável | [Jogar](https://tcherex.com/erva-e-sakura/) | [erva-e-sakura](https://github.com/tcherex/erva-e-sakura) |
+| **Eras** | Rhythm bullet hell num show em três eras | Protótipo jogável | [Jogar](https://tcherex.com/eras/) | [eras](https://github.com/tcherex/eras) |
+| **Bronze e Poeira** | Batalha de exércitos por turnos, épico de espada e sandália | Protótipo jogável | [Jogar](https://tcherex.com/bronze-e-poeira/) | [bronze-e-poeira](https://github.com/tcherex/bronze-e-poeira) |
 
 ### Tecnologia
 

@@ -8,7 +8,7 @@
 
 > {Uma frase que vende o jogo. Ex.: "Um soulslike 2D nas ruínas das Missões, contra o Boitatá."}
 
-**[▶ Jogar no navegador](https://tcherex.github.io/{repo}/)** · {Gênero} · {Status: protótipo / demo / lançado}
+**[▶ Jogar no navegador](https://tcherex.com/{repo}/)** · {Gênero} · {Status: protótipo / demo / lançado}
 
 ![Gameplay](docs/gameplay.gif)
 
