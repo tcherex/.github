@@ -1,53 +1,124 @@
 <p align="center">
-  <img src="logo.png" alt="Tchê-Rex Games" width="560">
+  <a href="https://tcherex.com"><img src="banner.png" alt="Tchê-Rex Games" width="100%"></a>
 </p>
 
-<p align="center"><b>Jogos 2D indie do pampa missioneiro.</b><br>
-Folclore gaúcho, arte feita à mão (e por código) e um T-rex que não alcança a cuia.</p>
+<h3 align="center">Jogos 2D indie do pampa missioneiro</h3>
 
 <p align="center">
-  <a href="https://tcherex.com">Site</a> ·
-  <a href="https://tcherex.com/devlog/">Devlog</a> ·
-  <a href="https://github.com/tcherex/.github/blob/main/CONTRIBUTING.md">Como contribuir</a>
+  Folclore gaúcho, ruínas das Missões e um T-rex que desistiu de alcançar a cuia e entrou nela.<br>
+  Todos os jogos rodam direto no navegador.
+</p>
+
+<p align="center">
+  <a href="https://tcherex.com"><img src="https://img.shields.io/badge/site-tcherex.com-3B2A63?style=for-the-badge" alt="Site: tcherex.com"></a>
+  <a href="https://tcherex.com/devlog/"><img src="https://img.shields.io/badge/devlog-bastidores-099C3F?style=for-the-badge" alt="Devlog"></a>
+  <a href="https://github.com/tcherex/.github/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/contribuir-guia-FDC242?style=for-the-badge" alt="Como contribuir"></a>
 </p>
 
 ---
 
-### Por que existimos
+## 🎮 Jogos
 
-A gente faz jogos pequenos, bonitos e com sotaque. As histórias vêm do Sul do Brasil: das ruínas das
-Missões, das lendas contadas no galpão, do minuano. A trilha sonora, às vezes, vem do heavy metal.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://tcherex.com/sepe-souls/"><img src="https://tcherex.com/jogos/sepe-souls.png" alt="Tela de título de Brasa e Ruína"></a>
+      <h3>Brasa e Ruína</h3>
+      <sub><b>Soulslike 2D</b> · protótipo jogável</sub>
+      <p>Um andarilho de poncho atravessa as ruínas de uma redução jesuítica, sob névoa, até o covil do Boitatá.</p>
+      <a href="https://tcherex.com/sepe-souls/"><b>▶ Jogar</b></a> · <a href="https://github.com/tcherex/sepe-souls">Código</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://tcherex.com/lendas-do-pampa/"><img src="https://tcherex.com/jogos/lendas-do-pampa.png" alt="Tela de título de Lendas do Pampa"></a>
+      <h3>Lendas do Pampa</h3>
+      <sub><b>Deck-builder roguelike</b> · protótipo jogável</sub>
+      <p>Cartas, causos e assombrações da coxilha. Do entardecer até a furna da Salamanca do Jarau.</p>
+      <a href="https://tcherex.com/lendas-do-pampa/"><b>▶ Jogar</b></a> · <a href="https://github.com/tcherex/lendas-do-pampa">Código</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://tcherex.com/sete-povos/"><img src="https://tcherex.com/jogos/sete-povos.png" alt="Tela de título de Sete Povos"></a>
+      <h3>Sete Povos</h3>
+      <sub><b>Tactics por turnos</b> · protótipo jogável</sub>
+      <p>Três defensores, quatro invasores e oito turnos para proteger a praça de uma redução missioneira.</p>
+      <a href="https://tcherex.com/sete-povos/"><b>▶ Jogar</b></a> · <a href="https://github.com/tcherex/sete-povos">Código</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://tcherex.com/erva-e-sakura/"><img src="https://tcherex.com/jogos/erva-e-sakura.png" alt="Tela de título de Erva e Sakura"></a>
+      <h3>Erva e Sakura</h3>
+      <sub><b>Cozy sim</b> · protótipo jogável</sub>
+      <p>Uma vila onde o casario missioneiro encontra as cerejeiras. Plante erva-mate e chá verde, sirva chimarrão e matcha.</p>
+      <a href="https://tcherex.com/erva-e-sakura/"><b>▶ Jogar</b></a> · <a href="https://github.com/tcherex/erva-e-sakura">Código</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://tcherex.com/eras/"><img src="https://tcherex.com/jogos/eras.png" alt="Tela de título de Eras"></a>
+      <h3>Eras</h3>
+      <sub><b>Rhythm bullet hell</b> · protótipo jogável</sub>
+      <p>Um show de dois minutos em três eras. Desvie das notas vermelhas e encoste nas douradas no beat.</p>
+      <a href="https://tcherex.com/eras/"><b>▶ Jogar</b></a> · <a href="https://github.com/tcherex/eras">Código</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://tcherex.com/bronze-e-poeira/"><img src="https://tcherex.com/jogos/bronze-e-poeira.png" alt="Tela de título de Bronze e Poeira"></a>
+      <h3>Bronze e Poeira</h3>
+      <sub><b>Batalha por turnos</b> · protótipo jogável</sub>
+      <p>Duas cidades-estado inventadas disputam o Vale de Brumacor. Recrute, dê ordens e derrube o estandarte inimigo.</p>
+      <a href="https://tcherex.com/bronze-e-poeira/"><b>▶ Jogar</b></a> · <a href="https://github.com/tcherex/bronze-e-poeira">Código</a>
+    </td>
+  </tr>
+</table>
 
-### Manifesto
+## 🧉 Manifesto
 
-1. Fazemos jogos pequenos, terminados e feitos com capricho.
-2. Contamos as lendas do Sul com respeito, humor e sotaque.
-3. Criamos em público: protótipo aberto, devlog honesto, ouvido atento.
-4. Nosso código é aberto para aprender, nunca para revender.
-5. E quando o chefe aparece, o rex mostra os dentes.
+> 1. Fazemos jogos pequenos, terminados e feitos com capricho.
+> 2. Contamos as lendas do Sul com respeito, humor e sotaque.
+> 3. Criamos em público: protótipo aberto, devlog honesto, ouvido atento.
+> 4. Nosso código é aberto para aprender, nunca para revender.
+> 5. E quando o chefe aparece, o rex mostra os dentes.
 
-### Jogos
+## 🦖 Quem faz
 
-Todos rodam direto no navegador.
+<table>
+  <tr>
+    <td width="220" align="center" valign="top">
+      <img src="alysson.png" alt="Foto de Alysson Borges" width="200"><br>
+      <b>Alysson Borges</b><br>
+      <sub>Fundador e desenvolvedor</sub><br>
+      <img src="https://img.shields.io/badge/game%20dev-solo-55DF5A?style=flat-square" alt="Game dev solo">
+    </td>
+    <td valign="top">
+      <p>
+        Desenvolvedor, professor de programação e IA e graduado em jogos. Gaúcho missioneiro, faz a
+        Tchê-Rex sozinho nas horas que sobram entre o trabalho e a sala de aula, transformando as lendas
+        e as ruínas da própria terra em jogos pequenos, bem-feitos e com sotaque. A trilha sonora da
+        produção, quase sempre, é power metal.
+      </p>
+      <ul>
+        <li>Desenha e programa cada jogo, do primeiro protótipo ao polimento</li>
+        <li>Pesquisa o folclore gaúcho e a história das Missões para contar tudo com respeito</li>
+        <li>Faz a arte e o som por código, em pixel art, vetor e Web Audio</li>
+        <li>Abre o processo no devlog e no código, para quem quiser aprender junto</li>
+      </ul>
+      <p><a href="https://github.com/dunkelhai">@dunkelhai no GitHub</a></p>
+    </td>
+  </tr>
+</table>
 
-| Jogo | Gênero | Status | Jogar | Código |
-|---|---|---|---|---|
-| **Brasa e Ruína** | Soulslike 2D nas ruínas das Missões, contra o Boitatá | Protótipo jogável | [Jogar](https://tcherex.com/sepe-souls/) | [sepe-souls](https://github.com/tcherex/sepe-souls) |
-| **Lendas do Pampa** | Deck-builder roguelike com o folclore gaúcho | Protótipo jogável | [Jogar](https://tcherex.com/lendas-do-pampa/) | [lendas-do-pampa](https://github.com/tcherex/lendas-do-pampa) |
-| **Sete Povos** | Tactics por turnos em hexágonos numa redução jesuítica | Protótipo jogável | [Jogar](https://tcherex.com/sete-povos/) | [sete-povos](https://github.com/tcherex/sete-povos) |
-| **Erva e Sakura** | Cozy sim numa vila gaúcho-japonesa | Protótipo jogável | [Jogar](https://tcherex.com/erva-e-sakura/) | [erva-e-sakura](https://github.com/tcherex/erva-e-sakura) |
-| **Eras** | Rhythm bullet hell num show em três eras | Protótipo jogável | [Jogar](https://tcherex.com/eras/) | [eras](https://github.com/tcherex/eras) |
-| **Bronze e Poeira** | Batalha de exércitos por turnos, épico de espada e sandália | Protótipo jogável | [Jogar](https://tcherex.com/bronze-e-poeira/) | [bronze-e-poeira](https://github.com/tcherex/bronze-e-poeira) |
+## 🛠️ Como é feito
 
-### Tecnologia
+<p>
+  <img src="https://img.shields.io/badge/Phaser%203-motor%20do%20jogo-3B2A63?style=flat-square" alt="Phaser 3">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Web%20Audio-som%20sintetizado-099C3F?style=flat-square" alt="Web Audio">
+  <img src="https://img.shields.io/badge/Astro-site-FF5D01?style=flat-square&logo=astro&logoColor=white" alt="Astro">
+</p>
 
-Phaser 3, TypeScript e Vite. A arte é pixel art e vetor gerados por código, e o som é sintetizado com Web Audio.
-
-### Licença
+## 📜 Licença
 
 O código está aberto para estudar, jogar, modificar e usar em sala de aula, **sem uso comercial**
 ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)).
 Arte, música, personagens e textos estão sob [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br).
 O nome e o logo **Tchê-Rex** são reservados.
 
-<p align="right"><img src="emblema.png" alt="" width="64"></p>
+<p align="center"><a href="https://tcherex.com"><img src="emblema.png" alt="Tchê-Rex" width="72"></a></p>
