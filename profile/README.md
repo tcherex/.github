@@ -50,4 +50,4 @@ O código está aberto para estudar, jogar, modificar e usar em sala de aula, **
 Arte, música, personagens e textos estão sob [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br).
 O nome e o logo **Tchê-Rex** são reservados.
 
-<p align="right"><img src="selo-metal.png" alt="" width="64"></p>
+<p align="right"><img src="emblema.png" alt="" width="64"></p>
